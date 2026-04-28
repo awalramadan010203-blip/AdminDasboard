@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  🍽 Dashboard Admin Menu
+</header>
+
+<nav>
+  <a href="#" onclick="showPage('list')">📋 List Menu</a>
+  <a href="#" onclick="showPage('detailNasi')">🍛 Nasi Goreng</a>
+  <a href="#" onclick="showPage('detailEsTeh')">🧋 Es Teh</a>
+  <a href="#" onclick="showPage('detailEsKrim')">🍨 Ice Cream</a>
+</nav>
+
+<div class="container">
+
+  <!-- LIST MENU -->
+  <div id="listPage">
+    <h2>Daftar Menu</h2>
+
+    <div class="card-table">
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Menu</th>
+            <th>Kategori</th>
+            <th>Harga</th>
+            <th>Status</th>
+            <th>Rating</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr onclick="showPage('detailNasi')">
+            <td>1</td>
+            <td>🍛 Nasi Goreng</td>
+            <td><span class="badge food">Food</span></td>
+            <td>Rp 25.000</td>
+            <td><span class="status ready">Ready</span></td>
+            <td>⭐⭐⭐⭐⭐</td>
+          </tr>
+          <tr onclick="showPage('detailEsTeh')">
+            <td>2</td>
+            <td>🧋 Es Teh</td>
+            <td><span class="badge drink">Beverage</span></td>
+            <td>Rp 8.000</td>
+            <td><span class="status sold">Sold Out</span></td>
+            <td>⭐⭐⭐⭐</td>
+          </tr>
+          <tr onclick="showPage('detailEsKrim')">
+            <td>3</td>
+            <td>🍨 Ice Cream</td>
+            <td><span class="badge dessert">Dessert</span></td>
+            <td>Rp 15.000</td>
+            <td><span class="status ready">Ready</span></td>
+            <td>⭐⭐⭐⭐⭐</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- DETAIL NASI -->
+   <div id="detailNasiPage" class="hidden">
+  <h2>Detail Menu</h2>
+
+  <div class="detail-card">
+
+    <!-- FOTO -->
+    <div class="image-group">
+      <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw48BVR1BgHd3xWQmoy8IoHaMWcRggDOYupPN7O4usUG8E6RbO" width="500" height="200">
+    </div>
+
+    <!-- KONTEN -->
+    <div class="detail-content">
+      <h3>🍛 Nasi Goreng Spesial</h3>
+      <p class="price">Rp 25.000</p>
+
+      <div class="info-grid">
+        <div>
+          <h4>Komposisi</h4>
+          <p>Nasi, ayam, telur, kecap</p>
+        </div>
+
+        <div>
+          <h4>Kalori</h4>
+          <p>± 300 kcal</p>
+        </div>
+      </div>
+
+      <h4>Ulasan</h4>
+      <div class="reviews">
+        <p>⭐⭐⭐⭐ Mantap</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <!-- DETAIL ES TEH -->
+<div id="detailEsTehPage" class="hidden">
+  <h2>Detail Menu</h2>
+
+  <div class="detail-card">
+
+    <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62" alt="Es Teh">
+
+    <div class="detail-content">
+      <h3>🧋 Es Teh</h3>
+      <p class="price">Rp 8.000</p>
+
+      <div class="info-grid">
+        <div>
+          <h4>Komposisi</h4>
+          <p>Teh, gula, es batu</p>
+        </div>
+
+        <div>
+          <h4>Kalori</h4>
+          <p>± 120 kcal</p>
+        </div>
+      </div>
+
+      <h4>Ulasan</h4>
+      <div class="reviews">
+        <p>⭐⭐⭐⭐ Segar banget!</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+  <!-- DETAIL ES KRIM -->
+  <div id="detailEsKrimPage" class="hidden">
+    <h2>Detail Menu</h2>
+    <div class="detail-card">
+      <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb" alt="Ice Cream">
+      <div class="detail-content">
+        <h3>🍨 Ice Cream</h3>
+        <p class="price">Rp 15.000</p>
+        <div class="info-grid">
+          <div>
+            <h4>Komposisi</h4>
+            <p>Susu, gula, coklat/vanilla, krim</p>
+          </div>
+          <div>
+            <h4>Kalori</h4>
+            <p>± 300 kcal</p>
+          </div>
+        </div>
+        <div class="reviews">
+          <p>⭐⭐⭐⭐⭐ Manis dan segar!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
